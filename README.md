@@ -6,7 +6,7 @@
 
 # Stephane Moreau
 
-**Engineering Manager, AI Banking @ Zopa Bank** · **LeadDev Featured Contributor** · **Founder, Blog for EMs**
+**Engineering Manager, AI Banking @ Zopa Bank** · **[LeadDev Featured Contributor](https://leaddev.com/community/stephane-moreau)** · **Founder, Blog for EMs**
 
 <sub>Previously at Mimecast · Ably · Egress · IG · Vonage &nbsp;|&nbsp; Oxford Saïd Executive Leadership Programme</sub>
 
@@ -53,7 +53,7 @@
   </tr>
   <tr>
     <td valign="top"><b>2026</b></td>
-    <td><b>LeadDev Featured Contributor</b>, writing on engineering management, career progression and how AI is changing the role. Co-hosted a discussion for banking & fintech leaders at LDX3 London.</td>
+    <td><b><a href="https://leaddev.com/community/stephane-moreau">LeadDev Featured Contributor</a></b>, writing on engineering management, career progression and how AI is changing the role. Co-hosted a discussion for banking & fintech leaders at LDX3 London.</td>
   </tr>
 </table>
 
@@ -93,6 +93,17 @@
 </td>
   </tr>
 </table>
+
+---
+
+## Featured Writing on LeadDev
+
+- **[How engineering managers actually get rated](https://leaddev.com/management/how-engineering-managers-actually-get-rated)**<br/>
+  <sub>The attribution problem for managers.</sub>
+- **[The engineering manager role is splitting in two](https://leaddev.com/career-development/the-engineering-manager-role-is-splitting-in-two)**<br/>
+  <sub>Which path will you choose?</sub>
+
+<sub>[All my LeadDev articles →](https://leaddev.com/community/stephane-moreau)</sub>
 
 ---
 
