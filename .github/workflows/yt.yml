@@ -7,17 +7,35 @@ on:
       - main
   workflow_dispatch:
 
+concurrency:
+  group: youtube-cards
+  cancel-in-progress: false
+
 jobs:
   build:
     runs-on: ubuntu-latest
     permissions:
       contents: write
     steps:
-      - uses: DenverCoder1/github-readme-youtube-cards@main
-        id: youtube-cards
-        with:
-          # Channel's auto-generated "Popular videos" playlist (UULP + channel ID without "UC"), most-viewed first
-          playlist_id: UULPxtclRELEt2-HdjjTQJJBXA
-          comment_tag_name: YOUTUBE-CARDS
-          show_duration: true
-          youtube_api_key: ${{ secrets.YOUTUBE_API_KEY }}
+      - uses: actions/checkout@v5
+
+      # Ranks the channel's uploads by live view count (YouTube Data API) and
+      # renders the top ones between the YOUTUBE-CARDS markers in README.md.
+      - name: Update most popular videos
+        run: python3 scripts/youtube_cards.py
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          CHANNEL_ID: UCxtclRELEt2-HdjjTQJJBXA
+          MAX_VIDEOS: "6"
+
+      - name: Commit changes
+        run: |
+          if git diff --quiet README.md; then
+            echo "No changes"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "docs(readme): Update YouTube cards"
+          git push
