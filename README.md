@@ -107,9 +107,9 @@
 
 ---
 
-## Latest Videos
+## Most Popular Videos
 
-Weekly videos on software engineering, AI and leadership.
+My most-watched videos. New ones every week on software engineering, AI and leadership.
 
 <div align="center">
 
