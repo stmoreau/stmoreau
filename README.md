@@ -58,7 +58,12 @@
 Weekly videos on software engineering, AI and leadership.
 
 <!-- BEGIN YOUTUBE-CARDS -->
-
+[![AI Isn't Replacing Engineers. It's Doing Something Much Worse](https://ytcards.demolab.com/?id=T3FfoE0EmBY&title=AI+Isn%27t+Replacing+Engineers.+It%27s+Doing+Something+Much+Worse&lang=en&timestamp=1796137218&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=594 "AI Isn't Replacing Engineers. It's Doing Something Much Worse")](https://www.youtube.com/watch?v=T3FfoE0EmBY)
+[![The Real Reason Big Tech Is Laying Off Engineers](https://ytcards.demolab.com/?id=qwMhaDuxYuM&title=The+Real+Reason+Big+Tech+Is+Laying+Off+Engineers&lang=en&timestamp=1795532426&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=566 "The Real Reason Big Tech Is Laying Off Engineers")](https://www.youtube.com/watch?v=qwMhaDuxYuM)
+[![The New Era of Software Engineering Has Just Begun](https://ytcards.demolab.com/?id=5KLmqFCPrLc&title=The+New+Era+of+Software+Engineering+Has+Just+Begun&lang=en&timestamp=1794927624&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=627 "The New Era of Software Engineering Has Just Begun")](https://www.youtube.com/watch?v=5KLmqFCPrLc)
+[![The 3 Skills That Will Get You Hired in the AI Interview Era](https://ytcards.demolab.com/?id=pGBB4rWSo0s&title=The+3+Skills+That+Will+Get+You+Hired+in+the+AI+Interview+Era&lang=en&timestamp=1794322830&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=623 "The 3 Skills That Will Get You Hired in the AI Interview Era")](https://www.youtube.com/watch?v=pGBB4rWSo0s)
+[![It's boring, but it'll make you a World Class Software Engineer](https://ytcards.demolab.com/?id=53QHvVzEjfc&title=It%27s+boring%2C+but+it%27ll+make+you+a+World+Class+Software+Engineer&lang=en&timestamp=1793718028&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=588 "It's boring, but it'll make you a World Class Software Engineer")](https://www.youtube.com/watch?v=53QHvVzEjfc)
+[![How Senior Engineers Stay Relevant Without Chasing AI Hype](https://ytcards.demolab.com/?id=TnDwHo3jIbY&title=How+Senior+Engineers+Stay+Relevant+Without+Chasing+AI+Hype&lang=en&timestamp=1793113239&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=521 "How Senior Engineers Stay Relevant Without Chasing AI Hype")](https://www.youtube.com/watch?v=TnDwHo3jIbY)
 <!-- END YOUTUBE-CARDS -->
 
 ---
