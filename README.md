@@ -6,20 +6,20 @@
 
 # Stephane Moreau
 
-**Engineering Manager, AI Banking @ Zopa Bank** · **[LeadDev Featured Contributor](https://leaddev.com/community/stephane-moreau)** · **Founder, Blog4EMs**
+**Senior Engineering Manager, AI Banking @ Zopa Bank** · **[LeadDev Featured Contributor](https://leaddev.com/community/stephane-moreau)** · **Founder, Blog4EMs**
 
 *University dropout who moved to London with no degree. Now I lead the teams building a bank's AI Assistant, and help engineers grow into leaders.*
 
 <a href="https://www.linkedin.com/in/stefmoreau"><img alt="LinkedIn" src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="https://www.youtube.com/@st.moreau?sub_confirmation=1"><img alt="YouTube" src="https://custom-icon-badges.demolab.com/badge/YouTube-FF0000?style=for-the-badge&logo=video&logoColor=white"/></a>
 <a href="https://www.blog4ems.com/"><img alt="Blog4EMs" src="https://custom-icon-badges.demolab.com/badge/Blog4EMs-FFE500?style=for-the-badge&logo=mail&logoColor=black"/></a>
-<a href="https://www.em-tools.io/"><img alt="EM Tools" src="https://custom-icon-badges.demolab.com/badge/em--tools.io-1F1F1F?style=for-the-badge&logo=tools&logoColor=white"/></a>
+<a href="https://www.em-tools.io/?utm_source=github&amp;utm_medium=profile"><img alt="EM Tools" src="https://custom-icon-badges.demolab.com/badge/em--tools.io-1F1F1F?style=for-the-badge&logo=tools&logoColor=white"/></a>
 
 <table>
   <tr>
     <td align="center"><h3>10+</h3><sub>years in tech</sub></td>
-    <td align="center"><h3>100+</h3><sub>engineers coached</sub></td>
-    <td align="center"><h3>10,000s</h3><sub>Blog4EMs readers</sub></td>
+    <td align="center"><h3>100+</h3><sub>coaching sessions</sub></td>
+    <td align="center"><h3>5,000+</h3><sub>Blog4EMs subscribers</sub></td>
     <td align="center"><h3>14,000+</h3><sub>LinkedIn followers</sub></td>
   </tr>
 </table>
@@ -64,7 +64,7 @@ My most-watched videos. New ones every week on software engineering, AI and lead
 
 <table>
   <tr><th align="left">Year</th><th align="left">Role</th><th align="left">Highlight</th></tr>
-  <tr><td valign="top"><b>2024</b></td><td valign="top"><b>Engineering Manager, AI Banking</b><br/><sub>Zopa Bank</sub></td><td>Taking Zopa's AI Assistant from 0 to 1: customers manage their money in natural language (text + voice)</td></tr>
+  <tr><td valign="top"><b>2024</b></td><td valign="top"><b>Senior Engineering Manager, AI Banking</b><br/><sub>Zopa Bank</sub></td><td>Taking Zopa's AI Assistant from 0 to 1: customers manage their money in natural language (text + voice)</td></tr>
   <tr><td valign="top"><b>2022</b></td><td valign="top"><b>Senior EM / Head of Developer Ecosystems</b><br/><sub>Ably</sub></td><td>4 global teams, 20+ engineers, 25+ open-source SDKs used by thousands of developers</td></tr>
   <tr><td valign="top"><b>2019</b></td><td valign="top"><b>Engineering Manager</b><br/><sub>Mimecast</sub></td><td>Cyber security unicorn, later acquired for $5.8B. Teams protecting millions from cyber threats</td></tr>
   <tr><td valign="top"><b>2016</b></td><td valign="top"><b>Software Engineer</b><br/><sub>Nexmo (Vonage)</sub></td><td>First tech job, one month after arriving in London with no degree, no connections and no safety net</td></tr>
@@ -78,32 +78,32 @@ My most-watched videos. New ones every week on software engineering, AI and lead
 
 <table>
   <tr>
-    <th width="50%" align="left">Land your next role</th>
-    <th width="50%" align="left">Grow as a leader</th>
+    <th width="50%" align="left">Preparing for interviews</th>
+    <th width="50%" align="left">Doing the job</th>
   </tr>
   <tr>
     <td valign="top">
 
-**[Voice AI Interview Coach](https://www.em-tools.io/interview-prep)**<br/>
-<sub>Practise behavioural interviews out loud, 24/7.</sub>
+**[The System Design Weekend](https://www.em-tools.io/system-design-weekend?utm_source=github&utm_medium=profile)**<br/>
+<sub>Two live mornings with me, learning and practising for the interview.</sub>
 
-**[Get hired as an Engineering Manager](https://www.em-tools.io/get-hired-engineering-manager)**<br/>
-<sub>The playbook for landing your first or next EM role.</sub>
+**[AI Interview Coach](https://www.em-tools.io/interview-prep?utm_source=github&utm_medium=profile)**<br/>
+<sub>Practise leadership interviews out loud. Your first session is free.</sub>
 
-**[1:1 Coaching](https://www.em-tools.io/one-to-one-sessions)**<br/>
-<sub>CV & LinkedIn reviews and mock interviews with me.</sub>
+**[Get Hired as an Engineering Manager](https://www.em-tools.io/get-hired-engineering-manager?utm_source=github&utm_medium=profile)**<br/>
+<sub>Your CV, LinkedIn and applications, set up for EM roles.</sub>
 
 </td>
     <td valign="top">
 
-**[The Engineering Manager's Field Guide](https://www.em-tools.io/em-field-guide)**<br/>
-<sub>Real, practical lessons from 10+ years in tech.</sub>
+**[EM Operating System](https://www.em-tools.io/em-operating-system?utm_source=github&utm_medium=profile)**<br/>
+<sub>1:1s, reviews and promotions in one Notion workspace.</sub>
 
-**[50+ EM Templates & Playbooks](https://www.em-tools.io/em-templates)**<br/>
-<sub>1:1s, planning, performance reviews and more, ready to use.</sub>
+**[The Engineering Manager Field Guide](https://www.em-tools.io/em-field-guide?utm_source=github&utm_medium=profile)**<br/>
+<sub>55 pages of management tactics. One sitting.</sub>
 
-**[Leadership Accelerator](https://www.em-tools.io/leadership-accelerator)**<br/>
-<sub>A 12-week programme from engineer to high-impact leader.</sub>
+**[1:1 Coaching](https://www.em-tools.io/engineering-manager-coaching?utm_source=github&utm_medium=profile)**<br/>
+<sub>An hour with me on your promotion, CV or interviews.</sub>
 
 </td>
   </tr>
@@ -115,7 +115,7 @@ My most-watched videos. New ones every week on software engineering, AI and lead
 
 ### Get one practical leadership insight every week
 
-Join 10,000s of engineering leaders from companies like Google, Microsoft, Apple, Netflix and Meta.
+Join 5,000+ subscribers. Read and recommended by people at AWS, Salesforce, PayPal, JPMorgan Chase, Skyscanner and Sky.
 
 <a href="https://www.blog4ems.com/"><img alt="Subscribe to Blog4EMs" src="https://custom-icon-badges.demolab.com/badge/Subscribe%20to%20Blog4EMs-FFE500?style=for-the-badge&logo=mail&logoColor=black"/></a>
 
