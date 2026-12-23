@@ -51,6 +51,8 @@ My most-watched videos. New ones every week on software engineering, AI and lead
 
 ## Featured Writing
 
+- **[AI makes engineers look more senior than they are](https://leaddev.com/ai/ai-makes-engineers-look-more-senior-than-they-are)** · <sub>LeadDev</sub><br/>
+  <sub>How to spot borrowed seniority.</sub>
 - **[How engineering managers actually get rated](https://leaddev.com/management/how-engineering-managers-actually-get-rated)** · <sub>LeadDev</sub><br/>
   <sub>The attribution problem for managers.</sub>
 - **[The engineering manager role is splitting in two](https://leaddev.com/career-development/the-engineering-manager-role-is-splitting-in-two)** · <sub>LeadDev</sub><br/>
